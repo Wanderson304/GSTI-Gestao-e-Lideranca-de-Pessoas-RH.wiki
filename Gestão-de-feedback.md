@@ -1,4 +1,4 @@
-**Técnicas de feedback**
+**Gestão de feedback**
 
 **Artigos**
 
